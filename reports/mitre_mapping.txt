@@ -1,0 +1,21 @@
+THREATWATCH - MITRE ATT&CK MAPPING
+Generated: 2026-12-22 19:49:57.893620
+==================================================
+
+Event: Multiple Failed Login Attempts
+Technique ID: T1110
+Technique: Brute Force
+Tactic: Credential Access
+---------------------------------------------
+
+Event: Successful Login
+Technique ID: T1078
+Technique: Valid Accounts
+Tactic: Initial Access
+---------------------------------------------
+
+Event: PowerShell Activity
+Technique ID: T1059.001
+Technique: PowerShell
+Tactic: Execution
+---------------------------------------------
